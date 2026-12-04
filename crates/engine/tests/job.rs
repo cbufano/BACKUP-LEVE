@@ -177,6 +177,34 @@ fn removed_from_source_keeps_the_backup() {
 }
 
 #[test]
+fn removed_folder_from_source_keeps_every_backup_copy_in_both_modes() {
+    for mode in [Mode::Sync, Mode::AddOnly] {
+        let f = synced();
+        write(&f.source.join("pasta").join("sub").join("c.txt"), "cê", T0);
+        sync(&f, mode);
+        fs::remove_dir_all(f.source.join("pasta")).unwrap();
+
+        let first = sync(&f, mode);
+        let second = sync(&f, mode);
+
+        assert_eq!(
+            names(&first.removed_from_source),
+            ["pasta/b.txt", "pasta/sub/c.txt"]
+        );
+        assert_eq!(
+            names(&second.removed_from_source),
+            names(&first.removed_from_source)
+        );
+        assert_eq!(read(&f.destination.join("pasta").join("b.txt")), "bê");
+        assert_eq!(
+            read(&f.destination.join("pasta").join("sub").join("c.txt")),
+            "cê"
+        );
+        assert_eq!(read(&f.destination.join("a.txt")), "versão 1");
+    }
+}
+
+#[test]
 fn gone_from_both_sides_leaves_the_index() {
     let f = synced();
     fs::remove_file(f.source.join("a.txt")).unwrap();

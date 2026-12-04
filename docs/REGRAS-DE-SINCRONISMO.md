@@ -12,6 +12,16 @@ O Backup Leve nunca apaga dado do usuário de forma definitiva.
 - Quando um arquivo da origem é substituído, a versão antiga vai para a Lixeira do Windows.
 - Quando um arquivo some da origem, a cópia no destino fica. O relatório mostra o arquivo.
 
+### O destino nunca perde um arquivo
+
+O programa nunca apaga um arquivo que já está no destino.
+
+- Apagar um arquivo ou uma pasta inteira na origem não apaga nada no destino.
+- O programa não tem modo "espelho". Nenhuma opção, configuração ou modo muda esta regra.
+- Quando o programa substitui um arquivo do destino, ele move a versão antiga para `substituidos`. Ele não apaga essa versão.
+- O programa só apaga os seus próprios arquivos de trabalho: os arquivos `.backup-leve-parcial` e a cópia antiga do índice em `.backup-leve\`.
+- Para tirar um arquivo do backup, o usuário apaga o arquivo no destino com as próprias mãos.
+
 ## Termos
 
 | Termo | Sentido |

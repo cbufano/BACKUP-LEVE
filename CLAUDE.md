@@ -15,6 +15,7 @@ Motor em Rust (`crates/engine`). Linha de comando em `crates/cli`. Janela em Tau
 ## Regras que não mudam
 
 - O programa nunca apaga dado do usuário de forma definitiva.
+- O programa nunca apaga um arquivo que já está no destino. Apagar algo na origem não apaga nada no destino. Não existe modo "espelho".
 - Arquivo em conflito não é tocado durante a execução. O usuário decide no fim.
 - O programa não roda como serviço. Ele abre, sincroniza e fecha (ADR 0002).
 - Toda regra de decisão fica em `crates/engine/src/decision.rs`, sem I/O, com teste.
