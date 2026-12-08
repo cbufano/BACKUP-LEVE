@@ -39,6 +39,10 @@ O programa compilado tem 2,6 MB.
 
 O programa com janela tem 6,7 MB.
 
+## Pendências de melhoria
+
+- [ ] Destino ausente ao abrir o programa. Hoje o backup trava quando o disco de destino não está disponível no momento em que o programa abre. O programa deve detectar o destino ausente, mostrar um aviso claro e deixar o usuário tentar de novo, sem travar. Relatado pelo dono em 08/12/2026.
+
 ## Fase 3 — Execução agendada
 
 - [ ] Modo `--silencioso`
@@ -57,4 +61,3 @@ O programa com janela tem 6,7 MB.
 
 - Linux e macOS
 - Modo serviço (só depois que o motor estiver estável)
-- Espelho estrito (apagar no destino o que sumiu da origem, com confirmação)
