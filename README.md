@@ -70,7 +70,9 @@ Os programas ficam em `target/release/`: `backup-leve.exe` (linha de comando) e 
 
 ## Instalar em outro computador
 
-O instalador ainda não é publicado no GitHub. Gere o instalador no computador que tem o código.
+Baixe o instalador na página [Releases](https://github.com/cbufano/BACKUP-LEVE/releases). O arquivo tem o nome `Backup-Leve_<versão>_x64-setup.exe`.
+
+Você também pode gerar o instalador no computador que tem o código.
 
 Gerar o instalador:
 
