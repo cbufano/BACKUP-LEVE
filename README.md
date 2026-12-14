@@ -68,6 +68,33 @@ Passos:
 
 Os programas ficam em `target/release/`: `backup-leve.exe` (linha de comando) e `backup-leve-janela.exe` (janela). Veja [app/README.md](app/README.md).
 
+## Instalar em outro computador
+
+O instalador ainda não é publicado no GitHub. Gere o instalador no computador que tem o código.
+
+Gerar o instalador:
+
+1. Abra a pasta `app`.
+2. Rode `npm install`. Rode este comando só na primeira vez.
+3. Rode `npm run tauri build`.
+
+O instalador fica em `target/release/bundle/nsis/`, com o nome `Backup Leve_<versão>_x64-setup.exe`. Ele tem cerca de 3 MB.
+
+Instalar:
+
+1. Copie o instalador para o outro computador.
+2. Abra o instalador com dois cliques.
+3. Siga as telas até o fim.
+4. Abra o Backup Leve pelo menu Iniciar.
+
+Notas:
+
+- O instalador é para Windows de 64 bits.
+- O instalador instala o programa só para o usuário atual. Ele não pede senha de administrador.
+- O instalador não tem assinatura de código. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e depois em **Executar assim mesmo**.
+- O programa usa o WebView2. O Windows 11 já tem. Se faltar, o instalador baixa o WebView2 pela internet.
+- Os perfis não vão junto com o instalador. O outro computador começa sem perfis.
+
 ## Usar pela linha de comando
 
 ```

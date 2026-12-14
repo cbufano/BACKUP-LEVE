@@ -16,6 +16,7 @@ Rode os comandos nesta pasta (`app/`).
 | `npm install` | Instala as dependências da tela. Rode uma vez. |
 | `npm run tauri dev` | Abre a janela em modo de desenvolvimento. |
 | `npm run tauri build -- --no-bundle` | Gera `target/release/backup-leve-janela.exe`, sem instalador. |
+| `npm run tauri build` | Gera o programa e o instalador em `target/release/bundle/nsis/`. |
 | `npm run dev` | Abre só a tela no navegador, com dados de exemplo. Serve para trabalhar no visual sem disco de backup. |
 
 ## Pré-visualização no navegador

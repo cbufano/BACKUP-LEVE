@@ -52,7 +52,8 @@ O programa com janela tem 6,7 MB.
 
 ## Fase 4 — Publicação
 
-- [ ] Instalador (NSIS ou MSI) gerado pelo CI
+- [x] Instalador NSIS gerado na máquina do desenvolvedor (`npm run tauri build`), testado pelo dono em 14/12/2026
+- [ ] Instalador gerado pelo CI
 - [ ] Versão portátil (um `.exe` só)
 - [ ] Assinatura de código
 - [ ] Primeira versão pública (0.1.0)

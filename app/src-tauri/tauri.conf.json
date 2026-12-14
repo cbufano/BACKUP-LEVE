@@ -36,7 +36,13 @@
       "icons/icon.icns",
       "icons/icon.ico"
     ],
-    "shortDescription": "Backup de pastas para um disco de destino"
+    "shortDescription": "Backup de pastas para um disco de destino",
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": ["PortugueseBR"]
+      }
+    }
   },
   "mainBinaryName": "backup-leve-janela"
 }
